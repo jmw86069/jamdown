@@ -1,0 +1,34 @@
+Package: jamdown
+Type: Package
+Title: Jam Markdown Workflows for Bioinformatics Data Analysis
+Version: 0.0.1.900
+Authors@R: c(
+    person(given="James M.",
+       family="Ward",
+       email="jmw86069@gmail.com",
+       comment=c(ORCID="0000-0002-9510-2848"),
+       role=c("aut", "cre", "cph")))
+Description: Custom Rmarkdown templates and supporting functions
+    which improve the data analysis workflow for common
+    bioinformatics data analysis workflows.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+biocViews:
+Depends: R (>= 4.5.0)
+Imports:
+    methods,
+    jamba,
+    jamma,
+    colorjam,
+    jamses,
+    yaml
+Suggests:
+Enhances:
+Remotes: github::jmw86069/jamma,
+    github::jmw86069/colorjam,
+    github::jmw86069/jamses
+URL: https://jmw86069.github.io/jamdown/
+BugReports: https://github.com/jmw86069/jamdown/issues
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
